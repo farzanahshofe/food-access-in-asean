@@ -12,8 +12,6 @@ An interactive Tableau dashboard was also developed to present the findings thro
 
 **Project Information**
 - **Project Type:** Data Mining
-- **Course:** CSC4600 – Data Mining
-- **Role:** Team Member – Group Project
 - **Dataset Period:** 2010–2021
 - **Countries:** Cambodia, Indonesia, Malaysia, Myanmar, Philippines and Thailand
 
